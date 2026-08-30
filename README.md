@@ -3,16 +3,9 @@
 </div>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Pacifico&weight=400&size=26&duration=3500&pause=800&color=FF91A4&center=true&vCenter=true&width=640&lines=hello+pretty+world+%E2%9C%A8;fullstack+developer+from+s%C3%A3o+paulo;i+build+things+that+work+and+feel+nice" alt="typing" />
-</p>
-
-<p align="center">
   <img src="https://camo.githubusercontent.com/14ae3f1a5ee87e6875824dd9006c4485cf4646d2c1f410ba6a3237cd379ff0f9/68747470733a2f2f692e70696e696d672e636f6d2f6f726967696e616c732f36312f32622f38632f36313262386332376631356336336330383035326438646532633162623135622e676966" width="360" alt="me, coding in my cozy little corner" />
 </p>
 
-<p align="center">
-  ˚ʚ♡ɞ˚ &nbsp; ✿ &nbsp; ˚ʚ♡ɞ˚ &nbsp; ✿ &nbsp; ˚ʚ♡ɞ˚
-</p>
 
 <h3 align="center">🎀 about me</h3>
 
@@ -69,10 +62,6 @@
     </td>
   </tr>
 </table>
-
-<p align="center">
-  ˚ʚ♡ɞ˚ &nbsp; ✿ &nbsp; ˚ʚ♡ɞ˚ &nbsp; ✿ &nbsp; ˚ʚ♡ɞ˚
-</p>
 
 <h3 align="center">💌 let's work together</h3>
 
