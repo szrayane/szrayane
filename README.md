@@ -2,11 +2,6 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=ff91a4&height=180&section=header&text=hi,%20i'm%20rayane%20♡&fontSize=46&fontColor=fff5f8&fontAlignY=38&desc=fullstack%20developer%20·%20são%20paulo&descAlignY=58&descSize=14" alt="header" />
 </div>
 
-<p align="center">
-  <img src="https://camo.githubusercontent.com/14ae3f1a5ee87e6875824dd9006c4485cf4646d2c1f410ba6a3237cd379ff0f9/68747470733a2f2f692e70696e696d672e636f6d2f6f726967696e616c732f36312f32622f38632f36313262386332376631356336336330383035326438646532633162623135622e676966" width="360" alt="me, coding in my cozy little corner" />
-</p>
-
-
 <h3 align="center">🎀 about me</h3>
 
 <p align="center">
@@ -63,11 +58,6 @@
   </tr>
 </table>
 
-<h3 align="center">💌 let's work together</h3>
-
-<p align="center">
-  available for junior roles ♡
-</p>
 
 <p align="center">
   <a href="mailto:rayhsdsouza@gmail.com">
